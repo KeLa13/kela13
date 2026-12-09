@@ -1,12 +1,12 @@
 {
-  "version": "0.30.199",
+  "version": "0.30.200",
   "asset": "XyetaBinder.exe",
-  "sha256": "15632d8bd1c01cd892a7f2bc11ad29bd93eb28ed489dcda3a2506063a4686046",
-  "size": 368809200,
-  "notes": "# Xyeta Binder 0.30.199\r\n\r\n- XBinder Smart точнее исправляет пунктуацию, согласование и некоторые опечатки в ответах на репорты.\r\n- Усилена защита ссылок, команд, цитат и смысла ответа. Smart по-прежнему работает локально; новую модель дообучения не включали.\r\n- Исправили текст стандартного бинда `.собир`. Пользовательские варианты бинда не меняются.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.199. Коммит сборки: 5e52aee8b80d557011d7297d448c76530f52fca8.\r\n",
+  "sha256": "74035c226bfef937500d52731daf920606bb16bcb88f1025a5f06ba4e757ce7b",
+  "size": 369719801,
+  "notes": "## Резервное подключение для входа\r\n\r\n- X Binder сначала подключается к штатному сервису. Если за 30 секунд подключиться не удаётся из-за сетевого сбоя, биндер автоматически пробует резервный адрес Google Cloud.\r\n- Вход по-прежнему через Discord. Аккаунт Google не нужен; правила доступа не изменились.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.200. Коммит сборки: 27fc7c46da74e577693c49b3e9fb2071a28cc3be.\r\n",
   "mandatory": false,
   "package_type": "installer",
   "components_asset": "components.json",
   "channel": "stable",
-  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.199/XyetaBinder.exe"
+  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.200/XyetaBinder.exe"
 }
