@@ -1,12 +1,12 @@
 {
-  "version": "0.30.204",
+  "version": "0.30.205",
   "asset": "XyetaBinder.exe",
-  "sha256": "412e95a362c9d32d1b79bc015f9a2e8470c124b628690fdec0b903590eebead6",
-  "size": 369002629,
-  "notes": "# X Binder 0.30.204\r\n\r\n## Таймеры и КД\r\n\r\n- В боковом меню появился раздел «КД». В него перенесены 77 записей из таблицы от 16 декабря 2026 года, включая ограничения и условия сброса.\r\n- Найди действие по названию, времени или условию. Для поиска по одному разделу выбери его в списке. Кнопка копирования переносит действие и время в буфер обмена.\r\n- Кнопка «Добавить» создаёт запись. Нажми на карандаш рядом с записью, чтобы изменить её или удалить с подтверждением. Можно создавать свои разделы.\r\n- Правки сохраняются в профиле на этом компьютере. Кнопка «Сбросить правки» возвращает исходный список после подтверждения.\r\n- Справочник открывается без интернета и загружается только при первом переходе во вкладку.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.204. Коммит сборки: 6137cf12bb22ff7d2e4b77dc48138c7d5a5028d1.\r\n",
+  "sha256": "221b8facb96023b6ef9cfe5d1194cbef6b24e78aeb808ddfa044b3b5c542722b",
+  "size": 368978531,
+  "notes": "# X Binder 0.30.205\r\n\r\n## Таймеры и КД\r\n\r\n- Обновлены времена, условия и варианты с Majestic Premium по актуальному списку. В справочнике 87 записей.\r\n- Убрана подпись под таблицей. Личные правки и кнопка сброса сохранены.\r\n- Тестовая миграция на Rust в этот релиз не входит.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.205. Коммит сборки: a9e3b8c46f68a4d276123fc137fc493b536c9a4d.\r\n",
   "mandatory": false,
   "package_type": "installer",
   "components_asset": "components.json",
   "channel": "stable",
-  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.204/XyetaBinder.exe"
+  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.205/XyetaBinder.exe"
 }
