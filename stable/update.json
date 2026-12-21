@@ -1,12 +1,12 @@
 {
-  "version": "0.30.205",
+  "version": "0.30.206",
   "asset": "XyetaBinder.exe",
-  "sha256": "221b8facb96023b6ef9cfe5d1194cbef6b24e78aeb808ddfa044b3b5c542722b",
-  "size": 368978531,
-  "notes": "# X Binder 0.30.205\r\n\r\n## Таймеры и КД\r\n\r\n- Обновлены времена, условия и варианты с Majestic Premium по актуальному списку. В справочнике 87 записей.\r\n- Убрана подпись под таблицей. Личные правки и кнопка сброса сохранены.\r\n- Тестовая миграция на Rust в этот релиз не входит.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.205. Коммит сборки: a9e3b8c46f68a4d276123fc137fc493b536c9a4d.\r\n",
+  "sha256": "bba600f09f2312f4f6ad30bbd39597757550c2a462554d2cd45282730e6f3672",
+  "size": 370410336,
+  "notes": "# X Binder 0.30.206\r\n\r\n- В основной канал перенесены изменения, проверенные в XBinder Rust Test 35: обработка ввода, локальный Smart, OCR и работа со справочником правил.\r\n- Поиск, импорт и обновление правил используют Rust. При ошибке импорта прежние данные сохраняются.\r\n- В интерфейсе пока используются Qt и CPython. Переход на Rust продолжается.\r\n\r\nЭто обычное обновление X Binder. Тестовые сборки дальнейшего переноса не входят в основной канал.\r\n\r\n[Скачать XyetaBinder.exe — без входа в GitHub](https://xyeta-private-updater.20kella01.workers.dev/download)\r\n\r\nВерсия: 0.30.206. Коммит сборки: 4cbbefa60c3400eae890990068c8d78a3ce8a56f.\r\n",
   "mandatory": false,
   "package_type": "installer",
   "components_asset": "components.json",
   "channel": "stable",
-  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.205/XyetaBinder.exe"
+  "download_url": "https://github.com/KeLa13/kela13/releases/download/v0.30.206/XyetaBinder.exe"
 }
